@@ -1,0 +1,478 @@
+{
+  "app_name": "Çınar Zil & Müzik Otomasyonu",
+  "version": "1.2.0",
+  "school_name": "Okul Zil ve Müzik Otomasyonu",
+  "theme": "Dark",
+  "system_paused": false,
+  "weekend_disabled": true,
+  "bell_volume": 85,
+  "music_volume": 55,
+  "ceremony_volume": 95,
+  "break_music_enabled": true,
+  "break_music_shuffle": true,
+  "stop_music_before_sec": 5,
+  "break_music_tracks": [
+    "sounds\\muzikler\\01_Bahar_Esintisi_Dinleti.wav",
+    "sounds\\muzikler\\02_Huzurlu_Teneffus_Piyano.wav",
+    "sounds\\muzikler\\03_Akustik_Melodi_Yayini.wav"
+  ],
+  "melodies": {
+    "student": "sounds\\melodiler\\klasik_ogrenci.wav",
+    "teacher": "sounds\\melodiler\\klasik_ogretmen.wav",
+    "break": "sounds\\melodiler\\klasik_teneffus.wav",
+    "paydos": "sounds\\melodiler\\klasik_paydos.wav"
+  },
+  "anons": {
+    "student_enabled": true,
+    "student_voice": "Varsayılan Öğrenci Anonsu",
+    "student_custom": "",
+    "teacher_enabled": true,
+    "teacher_voice": "Varsayılan Öğretmen Anonsu",
+    "teacher_custom": "",
+    "break_enabled": false,
+    "break_voice": "Erkek Ses (İyi Teneffüsler)",
+    "break_custom": "",
+    "paydos_enabled": true,
+    "paydos_voice": "Erkek Ses (İyi Akşamlar)",
+    "paydos_custom": ""
+  },
+  "ceremonies": {
+    "istiklal": "sounds\\marslar\\istiklal.wav",
+    "saygi_istiklal": "sounds\\marslar\\saygi.wav",
+    "saygi": "sounds\\marslar\\saygidurusu.wav",
+    "siren": "sounds\\marslar\\siren.wav"
+  },
+  "schedules": {
+    "Pazartesi": [
+      {
+        "lesson": 1,
+        "active": true,
+        "student": "08:28",
+        "teacher": "08:30",
+        "end": "09:10",
+        "is_paydos": false
+      },
+      {
+        "lesson": 2,
+        "active": true,
+        "student": "09:18",
+        "teacher": "09:20",
+        "end": "10:00",
+        "is_paydos": false
+      },
+      {
+        "lesson": 3,
+        "active": true,
+        "student": "10:08",
+        "teacher": "10:10",
+        "end": "10:50",
+        "is_paydos": false
+      },
+      {
+        "lesson": 4,
+        "active": true,
+        "student": "10:58",
+        "teacher": "11:00",
+        "end": "11:40",
+        "is_paydos": false
+      },
+      {
+        "lesson": 5,
+        "active": true,
+        "student": "12:23",
+        "teacher": "12:25",
+        "end": "13:05",
+        "is_paydos": false
+      },
+      {
+        "lesson": 6,
+        "active": true,
+        "student": "13:13",
+        "teacher": "13:15",
+        "end": "13:55",
+        "is_paydos": false
+      },
+      {
+        "lesson": 7,
+        "active": true,
+        "student": "14:03",
+        "teacher": "14:05",
+        "end": "14:45",
+        "is_paydos": false
+      },
+      {
+        "lesson": 8,
+        "active": true,
+        "student": "14:53",
+        "teacher": "14:55",
+        "end": "15:35",
+        "is_paydos": true
+      }
+    ],
+    "Salı": [
+      {
+        "lesson": 1,
+        "active": true,
+        "student": "08:28",
+        "teacher": "08:30",
+        "end": "09:10",
+        "is_paydos": false
+      },
+      {
+        "lesson": 2,
+        "active": true,
+        "student": "09:18",
+        "teacher": "09:20",
+        "end": "10:00",
+        "is_paydos": false
+      },
+      {
+        "lesson": 3,
+        "active": true,
+        "student": "10:08",
+        "teacher": "10:10",
+        "end": "10:50",
+        "is_paydos": false
+      },
+      {
+        "lesson": 4,
+        "active": true,
+        "student": "10:58",
+        "teacher": "11:00",
+        "end": "11:40",
+        "is_paydos": false
+      },
+      {
+        "lesson": 5,
+        "active": true,
+        "student": "12:23",
+        "teacher": "12:25",
+        "end": "13:05",
+        "is_paydos": false
+      },
+      {
+        "lesson": 6,
+        "active": true,
+        "student": "13:13",
+        "teacher": "13:15",
+        "end": "13:55",
+        "is_paydos": false
+      },
+      {
+        "lesson": 7,
+        "active": true,
+        "student": "14:03",
+        "teacher": "14:05",
+        "end": "14:45",
+        "is_paydos": false
+      },
+      {
+        "lesson": 8,
+        "active": true,
+        "student": "14:53",
+        "teacher": "14:55",
+        "end": "15:35",
+        "is_paydos": true
+      }
+    ],
+    "Çarşamba": [
+      {
+        "lesson": 1,
+        "active": true,
+        "student": "08:28",
+        "teacher": "08:30",
+        "end": "09:10",
+        "is_paydos": false
+      },
+      {
+        "lesson": 2,
+        "active": true,
+        "student": "09:18",
+        "teacher": "09:20",
+        "end": "10:00",
+        "is_paydos": false
+      },
+      {
+        "lesson": 3,
+        "active": true,
+        "student": "10:08",
+        "teacher": "10:10",
+        "end": "10:50",
+        "is_paydos": false
+      },
+      {
+        "lesson": 4,
+        "active": true,
+        "student": "10:58",
+        "teacher": "11:00",
+        "end": "11:40",
+        "is_paydos": false
+      },
+      {
+        "lesson": 5,
+        "active": true,
+        "student": "12:23",
+        "teacher": "12:25",
+        "end": "13:05",
+        "is_paydos": false
+      },
+      {
+        "lesson": 6,
+        "active": true,
+        "student": "13:13",
+        "teacher": "13:15",
+        "end": "13:55",
+        "is_paydos": false
+      },
+      {
+        "lesson": 7,
+        "active": true,
+        "student": "14:03",
+        "teacher": "14:05",
+        "end": "14:45",
+        "is_paydos": false
+      },
+      {
+        "lesson": 8,
+        "active": true,
+        "student": "14:53",
+        "teacher": "14:55",
+        "end": "15:35",
+        "is_paydos": true
+      }
+    ],
+    "Perşembe": [
+      {
+        "lesson": 1,
+        "active": true,
+        "student": "08:28",
+        "teacher": "08:30",
+        "end": "09:10",
+        "is_paydos": false
+      },
+      {
+        "lesson": 2,
+        "active": true,
+        "student": "09:18",
+        "teacher": "09:20",
+        "end": "10:00",
+        "is_paydos": false
+      },
+      {
+        "lesson": 3,
+        "active": true,
+        "student": "10:08",
+        "teacher": "10:10",
+        "end": "10:50",
+        "is_paydos": false
+      },
+      {
+        "lesson": 4,
+        "active": true,
+        "student": "10:58",
+        "teacher": "11:00",
+        "end": "11:40",
+        "is_paydos": false
+      },
+      {
+        "lesson": 5,
+        "active": true,
+        "student": "12:23",
+        "teacher": "12:25",
+        "end": "13:05",
+        "is_paydos": false
+      },
+      {
+        "lesson": 6,
+        "active": true,
+        "student": "13:13",
+        "teacher": "13:15",
+        "end": "13:55",
+        "is_paydos": false
+      },
+      {
+        "lesson": 7,
+        "active": true,
+        "student": "14:03",
+        "teacher": "14:05",
+        "end": "14:45",
+        "is_paydos": false
+      },
+      {
+        "lesson": 8,
+        "active": true,
+        "student": "14:53",
+        "teacher": "14:55",
+        "end": "15:35",
+        "is_paydos": true
+      }
+    ],
+    "Cuma": [
+      {
+        "lesson": 1,
+        "active": true,
+        "student": "08:28",
+        "teacher": "08:30",
+        "end": "09:10",
+        "is_paydos": false
+      },
+      {
+        "lesson": 2,
+        "active": true,
+        "student": "09:18",
+        "teacher": "09:20",
+        "end": "10:00",
+        "is_paydos": false
+      },
+      {
+        "lesson": 3,
+        "active": true,
+        "student": "10:08",
+        "teacher": "10:10",
+        "end": "10:50",
+        "is_paydos": false
+      },
+      {
+        "lesson": 4,
+        "active": true,
+        "student": "10:58",
+        "teacher": "11:00",
+        "end": "11:40",
+        "is_paydos": false
+      },
+      {
+        "lesson": 5,
+        "active": true,
+        "student": "12:23",
+        "teacher": "12:25",
+        "end": "13:05",
+        "is_paydos": false
+      },
+      {
+        "lesson": 6,
+        "active": true,
+        "student": "13:13",
+        "teacher": "13:15",
+        "end": "13:55",
+        "is_paydos": false
+      },
+      {
+        "lesson": 7,
+        "active": true,
+        "student": "14:03",
+        "teacher": "14:05",
+        "end": "14:45",
+        "is_paydos": false
+      },
+      {
+        "lesson": 8,
+        "active": true,
+        "student": "14:53",
+        "teacher": "14:55",
+        "end": "15:35",
+        "is_paydos": true
+      }
+    ],
+    "Cumartesi": [
+      {
+        "lesson": 1,
+        "active": false,
+        "student": "08:28",
+        "teacher": "08:30",
+        "end": "09:10",
+        "is_paydos": false
+      },
+      {
+        "lesson": 2,
+        "active": false,
+        "student": "09:18",
+        "teacher": "09:20",
+        "end": "10:00",
+        "is_paydos": false
+      },
+      {
+        "lesson": 3,
+        "active": false,
+        "student": "10:08",
+        "teacher": "10:10",
+        "end": "10:50",
+        "is_paydos": false
+      },
+      {
+        "lesson": 4,
+        "active": false,
+        "student": "10:58",
+        "teacher": "11:00",
+        "end": "11:40",
+        "is_paydos": false
+      },
+      {
+        "lesson": 5,
+        "active": false,
+        "student": "12:23",
+        "teacher": "12:25",
+        "end": "13:05",
+        "is_paydos": false
+      },
+      {
+        "lesson": 6,
+        "active": false,
+        "student": "13:13",
+        "teacher": "13:15",
+        "end": "13:55",
+        "is_paydos": true
+      }
+    ],
+    "Pazar": [
+      {
+        "lesson": 1,
+        "active": false,
+        "student": "08:28",
+        "teacher": "08:30",
+        "end": "09:10",
+        "is_paydos": false
+      },
+      {
+        "lesson": 2,
+        "active": false,
+        "student": "09:18",
+        "teacher": "09:20",
+        "end": "10:00",
+        "is_paydos": false
+      },
+      {
+        "lesson": 3,
+        "active": false,
+        "student": "10:08",
+        "teacher": "10:10",
+        "end": "10:50",
+        "is_paydos": false
+      },
+      {
+        "lesson": 4,
+        "active": false,
+        "student": "10:58",
+        "teacher": "11:00",
+        "end": "11:40",
+        "is_paydos": false
+      },
+      {
+        "lesson": 5,
+        "active": false,
+        "student": "12:23",
+        "teacher": "12:25",
+        "end": "13:05",
+        "is_paydos": false
+      },
+      {
+        "lesson": 6,
+        "active": false,
+        "student": "13:13",
+        "teacher": "13:15",
+        "end": "13:55",
+        "is_paydos": true
+      }
+    ]
+  },
+  "bell_history": []
+}
